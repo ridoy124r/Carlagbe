@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+ @layer utilities {
+      .hero-bg {
+        background-image: url('asset/hero_banner.png');
+      }
+    }
